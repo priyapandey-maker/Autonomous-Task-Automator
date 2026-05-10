@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+plyer
+requests
+openai
+langchain-openai
+langchain-community
+langchain-core
+PyPDF2
+google-generativeai
+faiss-cpu
